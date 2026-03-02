@@ -24,7 +24,7 @@ const steps = [
     icon: MessageSquare,
     title: "Lead Interesado Entra al Sistema",
     description:
-      "El paciente potencial deja sus datos. En ese mismo segundo, Neural Flow lo captura y activa el protocolo de contacto automático. Ningún lead se pierde.",
+      "El paciente potencial deja sus datos. En ese mismo segundo, NeuralDental lo captura y activa el protocolo de contacto automático. Ningún lead se pierde.",
   },
   {
     number: "04",

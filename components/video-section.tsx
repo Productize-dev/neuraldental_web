@@ -81,7 +81,7 @@ export function VideoSection() {
 
               {/* Top left label */}
               <div className="absolute left-4 top-4 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 backdrop-blur-sm">
-                <span className="text-xs font-medium text-white/70 tracking-wide">Neural Flow — Sistema Dental</span>
+                <span className="text-xs font-medium text-white/70 tracking-wide">NeuralDental — Sistema Dental</span>
               </div>
               {/* Top right live badge */}
               <div className="absolute right-4 top-4 flex items-center gap-1.5 rounded-lg border border-primary/40 bg-primary/10 px-3 py-1.5">

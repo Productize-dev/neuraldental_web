@@ -16,7 +16,7 @@ export function Footer() {
             </div>
           </div>
           <div className="flex flex-col leading-none">
-            <span className="font-mono text-base font-bold text-foreground">Neural Flow</span>
+            <span className="font-mono text-base font-bold text-foreground">NeuralDental</span>
             <span className="text-[9px] text-primary tracking-[0.2em] uppercase font-semibold">Para Dentistas</span>
           </div>
         </div>
@@ -39,7 +39,7 @@ export function Footer() {
         </div>
 
         <p className="text-xs text-muted-foreground">
-          {new Date().getFullYear()} Neural Flow. Todos los derechos reservados.
+          {new Date().getFullYear()} NeuralDental. Todos los derechos reservados.
         </p>
       </div>
     </footer>

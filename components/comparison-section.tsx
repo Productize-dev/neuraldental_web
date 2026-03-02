@@ -48,7 +48,7 @@ export function ComparisonSection() {
               Por que somos diferentes
             </span>
             <h2 className="mt-6 font-mono text-3xl font-extrabold tracking-tight text-foreground md:text-5xl text-balance">
-              Agencia Tradicional vs Neural Flow
+              Agencia Tradicional vs NeuralDental
             </h2>
           </div>
         </FadeIn>
@@ -76,7 +76,7 @@ export function ComparisonSection() {
             </div>
           </FadeIn>
 
-          {/* Neural Flow column */}
+          {/* NeuralDental column */}
           <FadeIn direction="right" delay={400}>
             <div className="relative h-full overflow-hidden rounded-2xl border-2 border-primary/25 bg-primary/[0.03] p-8 md:p-10">
               <div className="pointer-events-none absolute -bottom-10 -right-10 text-primary opacity-[0.08]" aria-hidden="true">
@@ -86,7 +86,7 @@ export function ComparisonSection() {
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary/10">
                   <Check className="h-3.5 w-3.5 text-primary" />
                 </span>
-                <h3 className="font-mono text-xl font-bold text-primary">Neural Flow</h3>
+                <h3 className="font-mono text-xl font-bold text-primary">NeuralDental</h3>
               </div>
               <div className="flex flex-col gap-4">
                 {neuralFlowBenefits.map((item) => (

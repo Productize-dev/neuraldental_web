@@ -8,8 +8,8 @@ const _inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const _spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk" });
 
 export const metadata: Metadata = {
-  title: 'Neural Flow | Automatiza las Ventas de tu Consultorio Dental con IA',
-  description: 'Neural Flow es el sistema integral de adquisición de pacientes para dentistas. Meta Ads con IA, bots de llamadas y mensajería automatizada. Agenda llena en piloto automático.',
+  title: 'NeuralDental | Automatiza las Ventas de tu Consultorio Dental con IA',
+  description: 'NeuralDental es el sistema integral de adquisición de pacientes para dentistas. Meta Ads con IA, bots de llamadas y mensajería automatizada. Agenda llena en piloto automático.',
   generator: 'v0.app',
   icons: {
     icon: [

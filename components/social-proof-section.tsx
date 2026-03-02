@@ -56,7 +56,7 @@ export function SocialProofSection() {
               Numeros Que Hablan Por Si Solos
             </h2>
             <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Resultados reales de dentistas en Mexico, Colombia, Peru y Chile que usan Neural Flow para llenar su agenda mes a mes.
+              Resultados reales de dentistas en Mexico, Colombia, Peru y Chile que usan NeuralDental para llenar su agenda mes a mes.
             </p>
           </div>
         </FadeIn>
