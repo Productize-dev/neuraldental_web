@@ -61,10 +61,11 @@ export function HeroSection() {
 
       <div className="relative z-10 mx-auto max-w-5xl text-center">
         <FadeIn delay={100}>
-          <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-4 py-2">
-            <ToothSVG size={14} className="text-primary" />
-            <span className="text-sm font-semibold text-primary">
-              Exclusivo para dentistas y clínicas dentales
+          <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-4 py-2.5">
+            <ToothSVG size={14} className="shrink-0 text-primary" />
+            <span className="flex flex-col items-start gap-0.5 text-left leading-tight text-primary sm:items-center sm:text-center">
+              <span className="font-mono text-sm font-extrabold tracking-tight md:text-base">100% Dental</span>
+              <span className="text-xs font-semibold text-primary/90 md:text-sm">Hecho solo para clínicas</span>
             </span>
           </div>
         </FadeIn>
@@ -73,12 +74,12 @@ export function HeroSection() {
           <h1 className="font-mono text-4xl font-extrabold leading-[1.1] tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl text-balance">
             Agrega{" "}
             <span className="relative inline-block">
-              <span className="relative z-10 text-primary">20-40 Pacientes</span>
+              <span className="relative z-10 text-primary">10 - 20 pacientes</span>
               <svg className="absolute -bottom-2 left-0 w-full" height="6" viewBox="0 0 200 6" preserveAspectRatio="none" aria-hidden="true">
                 <path d="M0 4 C40 0, 80 6, 120 2 C160 -2, 180 5, 200 3" stroke="#ff6b35" strokeWidth="2.5" fill="none" strokeLinecap="round" />
               </svg>
             </span>{" "}
-            Nuevos a Tu Clínica Dental Cada Mes.{" "}
+            Nuevos a Tu Clínica Dental Cada Mes{" "}
             <span className="text-muted-foreground">O No Pagas.</span>
           </h1>
         </FadeIn>
@@ -138,7 +139,7 @@ export function HeroSection() {
         <FadeIn delay={700}>
           <div className="mx-auto mt-20 grid max-w-3xl grid-cols-3 divide-x divide-border overflow-hidden rounded-2xl border border-border bg-card">
             {[
-              { value: "+200", label: "Clínicas dentales activas" },
+              { value: "100% Dental", label: "Hecho solo para clínicas" },
               { value: "30 días", label: "Para ver pacientes nuevos" },
               { value: "24/7", label: "IA agendando citas" },
             ].map((stat) => (

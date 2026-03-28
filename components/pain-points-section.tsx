@@ -13,7 +13,7 @@ const painPoints = [
 ]
 
 const solutions = [
-  "Un flujo predecible de 20-40 pacientes nuevos al mes, listos para agendar",
+  "Un flujo predecible de 10 - 20 pacientes nuevos al mes, listos para agendar",
   "Anuncios específicos para implantes, ortodoncia, blanqueamiento y más servicios dentales",
   "Tu IA responde en segundos, califica al paciente y agenda la cita mientras atiendes",
   "El sistema trabaja 24/7: lunes en la mañana, sábado por la noche, festivos",
@@ -89,7 +89,7 @@ export function PainPointsSection() {
                   <Check className="h-4 w-4 text-primary" />
                 </span>
                 <h3 className="font-mono text-xl font-bold text-foreground">
-                  Como te sentirias si pudieras...
+                  Como te sentirias si pudieras tener...
                 </h3>
               </div>
               <div className="flex flex-col gap-5">

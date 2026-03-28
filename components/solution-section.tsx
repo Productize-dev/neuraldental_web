@@ -1,6 +1,6 @@
 "use client"
 
-import { Megaphone, Bot, CalendarCheck, BarChart3 } from "lucide-react"
+import { Megaphone, Bot, CalendarCheck, MapPin } from "lucide-react"
 import { FadeIn } from "@/components/fade-in"
 import { ToothSVG, MolarSVG, DentalMirrorSVG, ShineSVG, CrosshairSVG, PlusSVG } from "@/components/tooth-pattern"
 
@@ -27,11 +27,11 @@ const features = [
       "El sistema agenda directamente en tu software dental. Los pacientes llegan confirmados con recordatorios por WhatsApp para eliminar los no-shows.",
   },
   {
-    icon: BarChart3,
-    title: "Control Total de Tu Clínica",
-    tag: "Dashboard",
+    icon: MapPin,
+    title: "Exclusivo en Tu Ciudad",
+    tag: "Cupos limitados",
     description:
-      "Ve en tiempo real cuántos leads entran, cuántas citas se agendan y cuánto factura cada tratamiento. Escala los servicios de mayor rentabilidad.",
+      "Aceptamos como máximo tres clínicas por ciudad. Mientras la tuya esté con nosotros, ningún competidor de tu zona podrá acceder al sistema.",
   },
 ]
 
@@ -57,7 +57,7 @@ export function SolutionSection() {
               La solución
             </span>
             <h2 className="mt-6 font-mono text-3xl font-extrabold tracking-tight text-foreground md:text-5xl text-balance">
-              El Único Sistema de Marketing Construido para Clínicas Dentales
+              El único sistema de marketing que necesitas para tu clínica dental
             </h2>
             <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-muted-foreground">
               No es una agencia generica. Cada herramienta, cada mensaje y cada anuncio esta pensado

@@ -38,14 +38,14 @@ const steps = [
     icon: CalendarCheck,
     title: "Cita Confirmada, No-Show Eliminado",
     description:
-      "La cita aparece en tu agenda con nombre, tratamiento de interes y datos del paciente. El sistema envia recordatorios por WhatsApp para reducir inasistencias.",
+      "La cita aparece en tu agenda con nombre, tratamiento de interes y datos del paciente. El sistema envia recordatorios por mensaje para reducir inasistencias.",
   },
   {
     number: "06",
     icon: DollarSign,
     title: "El Paciente Esta en Tu Sillon Dental",
     description:
-      "Llega informado, con expectativas claras y listo para iniciar su tratamiento. Tu cierras la venta del plan dental mientras el sistema ya trae al siguiente.",
+      "Llega informado, con expectativas claras y listo para iniciar su tratamiento. La IA va registrando lo que cuenta sobre su problema y los datos que va dejando —nombre, motivo de consulta, edad del niño si es ortodoncia infantil u otros detalles de la charla— para que llegues al sillón con contexto. Tú cierras la venta del plan dental mientras el sistema ya trae al siguiente.",
   },
 ]
 

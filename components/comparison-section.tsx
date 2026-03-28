@@ -7,7 +7,7 @@ import { ToothSVG, MolarSVG, ShineSVG, CrosshairSVG, ToothbrushSVG } from "@/com
 const agencyProblems = [
   "Fees mensuales altos sin garantia de pacientes",
   "Anuncios genericos que no hablan de odontologia",
-  "No conocen la diferencia entre un implante y una corona",
+  "Creativos virales o trends que suman vistas pero no convierten en citas",
   "Te piden 3 meses para ver resultados",
   "Gestionan 50 clientes de distintos rubros al mismo tiempo",
   "Sin seguimiento: el lead llega frio y se pierde",
@@ -22,8 +22,8 @@ const neuralFlowBenefits = [
   "Primeros pacientes en los primeros 30 días",
   "Nos especializamos SÓLO en clínicas dentales",
   "Bot llama al lead en segundos antes de que se enfrie",
-  "Entendemos que un implante vale $1,500 y lo comunicamos bien",
-  "Dashboard con citas agendadas, no sólo clics y alcances",
+  "Entendemos el valor de los servicios que ofrecen y lo comunicamos bien",
+  "Hasta 3 clínicas por ciudad: mientras la tuya esté con nosotros, tu competencia local no accede al sistema",
 ]
 
 export function ComparisonSection() {
